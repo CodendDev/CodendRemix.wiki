@@ -5,3 +5,7 @@
 * Zaprojektowanie side bar menu w figmie.
 * Implementacja MiniTask compomentu.
 
+## 7.10.2023
+
+* Implementacja wyglądu kontenerów statusów.
+* Poprawa wyglądu mini taska + hover i active.
