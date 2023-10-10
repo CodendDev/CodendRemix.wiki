@@ -9,3 +9,9 @@
 
 * Implementacja wyglądu kontenerów statusów.
 * Poprawa wyglądu mini taska + hover i active.
+
+## 9.10.2023
+
+* Dalsze zmiany w kontenerze statusów.
+* Utworzenie komponentu dla boarda
+* Dodanie logiki wciskania taska
