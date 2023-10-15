@@ -15,3 +15,9 @@
 * Dalsze zmiany w kontenerze statusów.
 * Utworzenie komponentu dla boarda
 * Dodanie logiki wciskania taska
+
+## 13.10.2023 - 14.10.2023
+
+* Modyfikowanie boarda, aby używał danych z api
+* Utworzenie routów - project/projectId/board
+* Poprawanie dom errorów z nestowania buttonów.
