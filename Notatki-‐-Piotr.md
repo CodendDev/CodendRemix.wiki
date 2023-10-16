@@ -21,3 +21,7 @@
 * Modyfikowanie boarda, aby używał danych z api
 * Utworzenie routów - project/projectId/board
 * Poprawanie dom errorów z nestowania buttonów.
+
+## 16.10.2023
+
+* Dodanie skeletonów do boarda i statusu i taska
