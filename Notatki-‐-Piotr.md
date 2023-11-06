@@ -25,3 +25,7 @@
 ## 16.10.2023
 
 * Dodanie skeletonów do boarda i statusu i taska
+
+## 03.11.2023 i 06.11.2023
+
+* Utworzenie customowych error componentów
