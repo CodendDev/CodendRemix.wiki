@@ -29,3 +29,12 @@
 ## 03.11.2023 i 06.11.2023
 
 * Utworzenie customowych error componentów
+
+## 06.11.2023 - 09.11.2023
+
+* Utworznie modali dla statusów i ich actiony aby działały.
+
+## 10.11.2023 - 14.11.2023
+
+* Tworzenie sidebara z taskami
+* Problemy z formsami, nauka fetchera, rozumienie inputów i baaaardzo długie debugowanie.
